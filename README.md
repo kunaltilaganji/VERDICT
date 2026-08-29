@@ -78,10 +78,11 @@ Add a file named `CNAME` at the repo root containing just your domain, point a D
 
 ## Outstanding items
 
-- [ ] **Poster.** The Poster button points at `static/pdfs/poster.pdf`, which does not exist yet.
-      Drop the file in at exactly that path and push — the button goes live with no HTML change.
-      Until then it 404s, so either push the poster before announcing the page, or temporarily
-      comment out that `<a>` block in `index.html` (it is marked with a `<!-- Placeholder -->` comment).
+- [x] **Poster.** Live at `static/pdfs/poster.pdf` (the final PowerPoint exported to PDF at the full
+      1400 x 1000 mm print size). The editable source is published alongside it as
+      `static/pdfs/poster.pptx`.
+- [x] **Video.** Embedded in the `#video` section after Limitations, and linked from the hero and the
+      nav. Served from `youtube-nocookie.com` so no YouTube cookie is set until a visitor hits play.
 - [ ] **Code link.** Points at `https://github.com/rohitsinha-iitfellow/mllm_verifiers`, currently
       private. Make it public (or repoint the two links — hero button and footer) before launch.
 - [ ] **Author links.** All six are live in the hero. To add ORCID/Scholar icons alongside, extend
